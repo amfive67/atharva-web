@@ -32,7 +32,7 @@ For production DB later, add in Vercel env:
 - `S3_BUCKET`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`
 - `AUTH_SECRET`
 
-## Features covered (§ prompt.txt)
+## Features covered 
 Registration + duplicate check, flexible field statuses, conditions, medications, encounters, vitals, investigations + uploads, surgeries, allergies, family, preventive/follow-ups, lifetime timeline + filters, search by ID/name/phone, returning-patient workflow, missing-info panel, clinical alerts, audit trail, role switcher, AI record-based summary, responsive UI.
 
 ## Notes
